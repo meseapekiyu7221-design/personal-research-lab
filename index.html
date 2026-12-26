@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#f4f5f4">
   <title>Personal Research Lab</title>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/lab.css">
 </head>
 <body>
   <header class="site-header">
@@ -16,7 +17,6 @@
   <main class="container">
     <section aria-labelledby="apps-heading">
       <h2 id="apps-heading" class="section-title">研究アプリ</h2>
-      <!-- カードは js/app.js の APPS から生成します -->
       <ul id="app-list" class="app-list"></ul>
       <noscript>
         <p>アプリ一覧を表示するには、JavaScriptを有効にしてください。</p>
@@ -24,9 +24,7 @@
     </section>
   </main>
 
-  <!-- カードを押したときのお知らせ -->
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
+  <script src="js/apps.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
